@@ -1,3 +1,5 @@
+from listar_gastos import listar_gastos, ver_total
+
 def menu():
     print("="*50)
     print("\tMI BOLSILLO\tFONDO DE EMPLEADOS UNIDOS")
