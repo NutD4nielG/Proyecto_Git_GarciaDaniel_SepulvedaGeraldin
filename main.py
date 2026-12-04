@@ -1,4 +1,4 @@
-from registrar_gasto import registrar_gasto
+import registrar_gasto
 from listar_gastos import listar_gastos, ver_total
 
 def menu():
@@ -20,7 +20,9 @@ def ejecutar_programa():
         opcion = input("Seleccione una opción: ")
 
         if opcion == "1":
-            print("Registrar gasto")
+            nuevo_gasto = registrar_gasto()
+            if nuevo_gasto:
+                gastos.append(nuevo_gasto)
 
         elif opcion == "2":
             listar_gastos(gastos)
