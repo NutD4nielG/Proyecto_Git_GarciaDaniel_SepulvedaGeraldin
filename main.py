@@ -1,3 +1,4 @@
+from registrar_gasto import registrar_gasto
 from listar_gastos import listar_gastos, ver_total
 
 def menu():
