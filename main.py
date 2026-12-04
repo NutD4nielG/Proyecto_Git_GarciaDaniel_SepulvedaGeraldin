@@ -9,3 +9,30 @@ def menu():
     \t\t2.Listar gastos
     \t\t3.Ver total gastado
     \t\t4.Salir""")
+    gastos = []
+
+def ejecutar_programa():
+    gastos = []
+
+    while True:
+        menu()
+        opcion = input("Seleccione una opción: ")
+
+        if opcion == "1":
+            print("Registrar gasto")
+
+        elif opcion == "2":
+            listar_gastos(gastos)
+
+        elif opcion == "3":
+            ver_total(gastos)
+
+        elif opcion == "4":
+            print("Gracias por utilizar Mi Bolsillo")
+            break
+
+        else:
+            print("Opción no válida. Intente nuevamente.")
+
+
+ejecutar_programa()
