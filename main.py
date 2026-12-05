@@ -1,3 +1,6 @@
+import registrar_gasto
+from listar_gastos import listar_gastos, ver_total
+
 def menu():
     print("="*50)
     print("\tMI BOLSILLO\tFONDO DE EMPLEADOS UNIDOS")
@@ -8,7 +11,6 @@ def menu():
     \t\t3.Ver total gastado
     \t\t4.Salir""")
 
-import registrar_gasto
 while True:
     menu()
     opcion = int(input("Ingrese opción: "))
