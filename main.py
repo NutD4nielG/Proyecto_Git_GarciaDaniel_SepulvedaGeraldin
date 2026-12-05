@@ -1,5 +1,5 @@
 import registrar_gasto
-from listar_gastos import listar_gastos, ver_total
+import listar_gastos
 
 def menu():
     print("="*50)
@@ -17,3 +17,6 @@ while True:
     match opcion:
         case 1:
             registrar_gasto.registrar_gasto()
+
+        case 2:
+            pass
