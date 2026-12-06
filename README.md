@@ -72,7 +72,7 @@ Durante el desarrollo se utilizaron diferentes ramas para organizar el trabajo d
 - main: rama principal del proyecto.
 - feature/registrar-gasto: desarrollo de la función para registrar gastos.
 - feature/listar-total: desarrollo de las funciones para listar gastos y calcular el total.
-- fix/validar-valor: corrección y validación del valor ingresado.
+
 
 ## 8. Resolución de conflictos
 
