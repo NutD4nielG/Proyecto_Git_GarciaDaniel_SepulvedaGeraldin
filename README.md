@@ -72,7 +72,7 @@ Durante el desarrollo se utilizaron diferentes ramas para organizar el trabajo d
 - main: rama principal del proyecto.
 - feature/registrar-gasto: desarrollo de la función para registrar gastos.
 - feature/listar-total: desarrollo de las funciones para listar gastos y calcular el total.
-- fix/validar-valor: corrección y validación del valor ingresado.
+
 
 ## 8. Evidencias del proyecto
 
@@ -166,6 +166,7 @@ Fast-forward
 ```
 ## 9. Resolución de conflictos
 
+<<<<<<< HEAD
 Se realiza conflicto en la unión de las ramas: feature/registrar-gasto y feature/listar-total
 ![alt text](image-18.png)
 ---
@@ -178,7 +179,55 @@ Se realiza Git revert a versión anterior del conflicto
 Parte 2 del Git revert
 ![alt text](image-21.png)
 ---
+=======
+## 9. Evidencias del proyecto
 
+Las capturas de pantalla de los procesos realizados se encuentran organizadas en la carpeta ("...........?).
+
+Se deben incluir las siguientes evidencias:
+
+## Evidencias de los comandos utilizados en Git
+>>>>>>> feature/listar-total
+
+### 1. Clonación del repositorio (`git clone`)
+
+Este comando permite copiar el repositorio remoto de GitHub en nuestro computador para trabajar en el proyecto de manera local.
+
+![Evidencia de clonación del repositorio](<WhatsApp Image 2026-12-03 at 8.48.31 PM.jpeg>)
+
+---
+
+### 2. Consulta del estado del repositorio (`git status`)
+
+Este comando permite revisar el estado del proyecto, identificar la rama actual y saber si existen archivos modificados o cambios pendientes de confirmar.
+
+![Evidencia del comando git status](WhatsApp Image 2026-12-04 at 5.53.05 PM.jpeg>)
+
+---
+
+### 3. Actualización del repositorio (`git pull`)
+
+Este comando permite descargar e integrar los cambios del repositorio remoto en nuestra rama local, manteniendo actualizado el proyecto.
+
+![Evidencia del comando git pull](<WhatsApp Image 2026-12-04 at 10.10.11 AM.jpeg>)
+
+---
+
+### 4. Unión de ramas (`git merge`)
+
+Este comando permite integrar los cambios realizados en una rama con otra, combinando el trabajo desarrollado por los integrantes del equipo.
+
+![Evidencia del comando git merge](<WhatsApp Image 2026-12-05 at 8.37.11 AM.jpeg>)
+
+---
+
+### 5. Consulta y administración de ramas (`git branch`)
+
+Este comando permite visualizar las ramas existentes en el repositorio y reconocer en cuál estamos trabajando. Las ramas permiten desarrollar diferentes funcionalidades sin modificar directamente la rama principal `main`.
+
+![Evidencia del comando git branch](<WhatsApp Image 2026-12-05 at 8.21.33 AM.jpeg>)
+
+---
 ## 10. Enlace del repositorio
 
 [Proyecto_Git_GarciaDaniel_SepulvedaGeraldin](https://github.com/NutD4nielG/Proyecto_Git_GarciaDaniel_SepulvedaGeraldin.git)
