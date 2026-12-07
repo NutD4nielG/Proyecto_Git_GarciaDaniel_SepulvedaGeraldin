@@ -90,7 +90,7 @@ Se deben incluir las siguientes evidencias:
 
 Este comando permite copiar el repositorio remoto de GitHub en nuestro computador para trabajar en el proyecto de manera local.
 
-![Evidencia de clonación del repositorio](<evidencias/Image clone 2026-12-03 at 8.49.51 PM.jpeg>)
+![Evidencia de clonación del repositorio](<evidencias/WhatsApp Image 2026-12-03 at 8.48.31 PM.jpeg>)
 
 ---
 
@@ -98,7 +98,7 @@ Este comando permite copiar el repositorio remoto de GitHub en nuestro computado
 
 Este comando permite revisar el estado del proyecto, identificar la rama actual y saber si existen archivos modificados o cambios pendientes de confirmar.
 
-![Evidencia del comando git status](<evidencias/Imagen status 2026-12-04 at 5.53.05 PM.jpeg>)
+![Evidencia del comando git status](<evidencias/WhatsApp Image 2026-12-04 at 5.53.05 PM.jpeg>)
 
 ---
 
@@ -106,7 +106,7 @@ Este comando permite revisar el estado del proyecto, identificar la rama actual 
 
 Este comando permite descargar e integrar los cambios del repositorio remoto en nuestra rama local, manteniendo actualizado el proyecto.
 
-![Evidencia del comando git pull](<evidencias/Image pull 2026-12-04 at 10.10.11 AM.jpeg>)
+![Evidencia del comando git pull](<evidencias/WhatsApp Image 2026-12-04 at 10.10.11 AM.jpeg>)
 
 ---
 
@@ -114,7 +114,7 @@ Este comando permite descargar e integrar los cambios del repositorio remoto en 
 
 Este comando permite integrar los cambios realizados en una rama con otra, combinando el trabajo desarrollado por los integrantes del equipo.
 
-![Evidencia del comando git merge](<evidencias/Image merge 2026-12-05 at 8.37.11 AM.jpeg>)
+![Evidencia del comando git merge](<evidencias/WhatsApp Image 2026-12-05 at 8.37.11 AM.jpeg>)
 
 ---
 
@@ -122,7 +122,7 @@ Este comando permite integrar los cambios realizados en una rama con otra, combi
 
 Este comando permite visualizar las ramas existentes en el repositorio y reconocer en cuál estamos trabajando. Las ramas permiten desarrollar diferentes funcionalidades sin modificar directamente la rama principal `main`.
 
-![Evidencia del comando git branch](<evidencias/Image branch 2026-12-05 at 8.21.33 AM.jpeg>)
+![Evidencia del comando git branch](<evidencias/WhatsApp Image 2026-12-05 at 8.21.33 AM.jpeg>)
 
 ---
 ## 10. Enlace del repositorio
