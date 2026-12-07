@@ -28,10 +28,10 @@ Su objetivo es facilitar el control de los gastos mediante el registro, consulta
 
 El programa cuenta con un menú principal que contiene las siguientes opciones:
 
-1. *Registrar gasto:* permite ingresar la descripción, categoría y valor de un gasto.
-2. *Listar gastos:* muestra todos los gastos registrados.
-3. *Ver total gastado:* calcula y muestra la cantidad total de dinero gastado.
-4. *Salir:* permite finalizar la ejecución del programa.
+1. *Registrar gasto:* Permite ingresar la descripción, categoría y valor de un gasto.
+2. *Listar gastos:* Muestra todos los gastos registrados.
+3. *Ver total gastado:* Calcula y muestra la cantidad total de dinero gastado.
+4. *Salir:* Permite finalizar la ejecución del programa.
 
 ### Validaciones
 
@@ -74,26 +74,114 @@ Durante el desarrollo se utilizaron diferentes ramas para organizar el trabajo d
 - feature/listar-total: desarrollo de las funciones para listar gastos y calcular el total.
 - fix/validar-valor: corrección y validación del valor ingresado.
 
-## 8. Resolución de conflictos
+## 8. Evidencias del proyecto
 
-.....
+Configuración de Git en el dispositivo
+![alt text](image-4.png)
+---
+Creación de .gitignore
+![alt text](image-6.png)
+---
+Creación de README.md
+![alt text](image-7.png)
+---
+Creación de repositorio local de "Initial commit" con archivos.
+![alt text](image-2.png)
+---
+```bash
+cd Proyecto_Git_GarciaDaniel_SepulvedaGeraldin
+git init
+git add .
+git commit -m "Initial commit"
+```
+---
+Repositorio publicado en Github
+![alt text](image-1.png)
+---
+Agregando colaborador en repositorio remoto
+![alt text](image-8.png)
+---
+Creación de branch
+![alt text](image-5.png)
+---
+```powershell
+git branch registrar-gasto
+git status
+```
+---
+Creación de función de feature/ registrar_gasto y su respectivo commit
+![alt text](image-9.png)
+---
+Commit de bug fixes
+![alt text](image-12.png)
+---
+```powershell
+cd Proyecto_Git_GarciaDaniel_SepulvedaGeraldin
+git add .
+conventional commit
+```
+---
+Cambio de nombre en branch en remoto
+![alt text](image-13.png)
+---
+Ajuste de branch en repositorio local
+![alt text](image-14.png)
+---
+Ajuste de error en branch
+![alt text](image-15.png)
+---
+Refactor de función gasto
+![alt text](image-16.png)
+---
+Git merge de ramas
+![alt text](image-17.png)
+---
+```powershell
+PS D:\CAMPUSLANDS\Git\NutD4nielG\Proyecto_Git_GarciaDaniel_SepulvedaGeraldin> git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+PSD:\CAMPUSLANDS\Git\NutD4nielG\Proyecto_Git_GarciaDaniel_SepulvedaGeraldin> git merge feature/registrar-gasto
+Updating 714737c..ba5001c
+Fast-forward
+ main.py           | 10 +++++++++-
+ registrar_gasto.py | 24 ++++++++++++++++++++++++
+ 2 files changed, 33 insertions(+), 1 deletion(-)
+ create mode 100644 registrar_gasto.py
+```
+---
+Uso de Git pull
+![alt text](image-22.png)
+---
+```powershell
+PS D:\CAMPUSLANDS\Git\NutD4nielG\Proyecto_Git_GarciaDaniel_SepulvedaGeraldin> git branch
+  feature/listar-total
+  feature/registrar-gasto
+* main
+PS D:\CAMPUSLANDS\Git\NutD4nielG\Proyecto_Git_GarciaDaniel_SepulvedaGeraldin> git pull
+Updating 82b6323..ed947f3
+Fast-forward
+ README.md | 102 ++++++++++++++++++++++++++++++++++++++++++++++++++
+ main.py   |  76 +++++++++++++++++++++++++++++++-------
+ 2 files changed, 163 insertions(+), 15 deletions(-)
+```
+## 9. Resolución de conflictos
 
-## 9. Evidencias del proyecto
-
-Las capturas de pantalla de los procesos realizados se encuentran organizadas en la carpeta ("...........?).
-
-Se deben incluir las siguientes evidencias:
-
-1. Clonación del repositorio (git clone).
-2. Envío de cambios a GitHub (git push).
-3. Actualización del repositorio (git pull).
-4. Unión de ramas (git merge).
-5. Resolución de conflictos.
-6. Reversión de cambios (git revert).
+Se realiza conflicto en la unión de las ramas: feature/registrar-gasto y feature/listar-total
+![alt text](image-18.png)
+---
+Se selecciona "Accept current change" es el cambio que deseamos aplicar para solucionar el conflicto
+![alt text](image-19.png)
+---
+Se realiza Git revert a versión anterior del conflicto
+![alt text](image-20.png)
+---
+Parte 2 del Git revert
+![alt text](image-21.png)
+---
 
 ## 10. Enlace del repositorio
 
-**Repositorio en GitHub:
+[Proyecto_Git_GarciaDaniel_SepulvedaGeraldin](https://github.com/NutD4nielG/Proyecto_Git_GarciaDaniel_SepulvedaGeraldin.git)
 
 ## 11. Conclusión
 
